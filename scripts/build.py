@@ -26,7 +26,7 @@ for i, p in enumerate(projects):
     </article>''')
 page = '''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shaojie’s Web Lab · 实验与探索</title><meta name="description" content="谭邵杰的 Web 实验导航：MoE 通信可视化、Ascend 性能测量、民生数据观察、产品原型、对话学习教程、湖滨雨天约会地图与在线简历。">
+<title>Shaojie’s Web Lab · 实验与探索</title><meta name="description" content="谭邵杰的 Web 实验导航：MoE 通信可视化、Ascend 性能测量、民生数据观察、产品原型、对话学习教程、湖滨雨天约会地图、追星影像档案与在线简历。">
 <meta name="theme-color" content="#f6f5f1"><meta property="og:title" content="Shaojie’s Web Lab · 实验与探索"><meta property="og:description" content="从一个想法，到一个可以打开的网页。探索技术、数据与生活中的小实验。"><meta property="og:type" content="website"><meta property="og:url" content="https://kirrito-k423.github.io/"><meta property="og:image" content="https://kirrito-k423.github.io/assets/previews/moe.webp">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/navigation.css"><script defer src="assets/navigation.js"></script></head>
 <body><a class="skip" href="#projects">跳到项目导航</a><div class="page-shell">
@@ -36,5 +36,5 @@ page = '''<!doctype html>
 <div class="toolbar" hidden><div class="filters" role="group" aria-label="按项目分类筛选"><button type="button" class="selected" data-filter="全部" aria-pressed="true">全部 <span>__COUNT__</span></button>__FILTERS__</div><label class="search"><span aria-hidden="true">⌕</span><input type="search" placeholder="搜索项目、关键词…" aria-label="搜索项目、关键词"></label></div>
 <p id="result-status" class="sr-only" role="status" aria-live="polite">显示 __TOTAL__ 个项目</p><div class="projects-grid">__CARDS__</div><div class="empty" hidden><h3>还没有匹配的项目</h3><p>试试其他关键词，或回到全部项目。</p><button type="button" id="reset">清除筛选</button></div>
 </section><section class="closing"><span class="closing-mark" aria-hidden="true">↗</span><div><h2>保持好奇，继续动手。</h2><p>这里收录独立维护的 Web 项目。点击预览图或标题即可在新窗口打开。</p></div><a href="https://github.com/Kirrito-k423" target="_blank" rel="noopener noreferrer">在 GitHub 看更多 ↗</a></section></main>
-<footer><span>© 2026 Shaojie Tan <span class="footer-divider">/</span> Built for curiosity.</span><span>案例目录 · 更新于 2026.11.09 <a href="/archives/">旧博客归档 ↗</a></span></footer></div></body></html>'''
+<footer><span>© 2026 Shaojie Tan <span class="footer-divider">/</span> Built for curiosity.</span><span>案例目录 · 更新于 2026.11.17 <a href="/archives/">旧博客归档 ↗</a></span></footer></div></body></html>'''
 (ROOT / 'index.html').write_text(page.replace('__CARDS__', '\n'.join(cards)).replace('__FILTERS__', filters).replace('__COUNT__', f'{len(projects):02d}').replace('__TOTAL__', str(len(projects))))

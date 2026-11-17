@@ -92,6 +92,21 @@
     ]
   },
   {
+    "id": "idolcrush",
+    "name": "IDOLCRUSH 追星主页",
+    "subtitle": "把喜欢的瞬间收藏在一起",
+    "category": "兴趣收藏",
+    "label": "FAN ARCHIVE",
+    "path": "IdolCrush/",
+    "repo": "IdolCrush",
+    "description": "为七位艺人整理 4K 写真、公开行程与分类视频，支持全年日历、回归期筛选和 B 站账号更新。",
+    "tags": [
+      "4K 写真",
+      "行程日历",
+      "视频归档"
+    ]
+  },
+  {
     "id": "resume",
     "name": "Resume Online",
     "subtitle": "工作、研究与工程实践的一个切面",

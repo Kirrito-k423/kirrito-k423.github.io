@@ -2,6 +2,8 @@
 
 GitHub Pages 实验站导航：https://kirrito-k423.github.io/
 
+追星影像档案：[IDOLCRUSH](https://kirrito-k423.github.io/IdolCrush/)，包含艺人写真、公开行程和分类视频。
+
 静态 HTML / CSS / JavaScript，无运行时依赖、第三方字体或 CDN。旧博客文章与 `/archives/` 保留。
 
 ## 更新项目
