@@ -45,6 +45,21 @@
     ]
   },
   {
+    "id": "itistime",
+    "name": "ItisTime 价格观察站",
+    "subtitle": "看懂价格走势，找准入手时机",
+    "category": "数据观察",
+    "label": "PRICE TRACKER",
+    "path": "ItisTime/",
+    "repo": "ItisTime",
+    "description": "追踪折叠屏、RTX 5070 系列和头显的价格。查看每日走势、促销节点、转转挂牌价和成交区间，按规格与品相对照报价。",
+    "tags": [
+      "消费电子",
+      "价格走势",
+      "转转行情"
+    ]
+  },
+  {
     "id": "matchmaking",
     "name": "Modern Matchmaking",
     "subtitle": "探索有边界的渐进式自我表达",
